@@ -28,3 +28,22 @@ virtual void Render() {
 ```
 
 # Contains
+**All the things that the container contains**
+## SFML
+- `sf::Drawables*`
+- `sf::Textures*`
+- `sf::Sounds*`
+
+## Geometry
+- `geo::Text*`
+- `geo::Circle*`
+- `geo::CircleConstraint*`
+
+## More to come
+
+# Add and remove
+**You can add and remove different types to the container with the Container.Add() and Container.Remove() methods**
+```cpp
+Container.Add(*circle); // This includes all of the types the container contains
+Container.Remove(*Drawable);
+```
