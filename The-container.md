@@ -1,4 +1,4 @@
-## How to use the container
+# How to use the container
 **The container is a class which contains all the objects, circles, sounds, texts etc etc**
 
 You can use it like this inside your solvers Load() method
@@ -27,4 +27,4 @@ virtual void Render() {
 }
 ```
 
-## Contains
+# Contains
