@@ -26,3 +26,5 @@ virtual void Render() {
   Window.display();
 }
 ```
+
+## Contains
